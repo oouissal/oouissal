@@ -71,7 +71,7 @@ Worked on **WavePMS V2.0** (Laravel, Filament, Livewire): internationalization, 
 <td align="center">✿</td>
 <td>
 
-### Co-founder
+### Active Member
 
 **TruckNet** · AI & Transport Safety
 
