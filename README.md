@@ -1,138 +1,97 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:160D24,40:6D28D9,75:DB4A91,100:F9A8D4&height=220&section=header&text=Ouissal%20Nari&fontSize=58&fontColor=FFFFFF&fontAlignY=38&desc=Data%20%26%20Artificial%20Intelligence%20Engineer&descAlignY=60&descSize=17&animation=fadeIn" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1A1025,45:8B5CF6,75:EC4899,100:F9A8D4&height=220&section=header&text=Ouissal%20Nari&fontSize=55&fontColor=FFFFFF&fontAlignY=38&desc=Data%20%26%20AI%20Engineering%20Student&descAlignY=58&descSize=18&animation=fadeIn" width="100%"/>
 
 <br/>
 
 <a href="https://www.linkedin.com/in/ouissal-nari-33257b313/">
-<img src="https://img.shields.io/badge/LinkedIn-DB4A91?style=for-the-badge&logo=linkedin&logoColor=white"/>
+<img src="https://img.shields.io/badge/LinkedIn-EC4899?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/>
 </a>
 <a href="mailto:nari.ouissall@gmail.com">
-<img src="https://img.shields.io/badge/Email-8B5CF6?style=for-the-badge&logo=gmail&logoColor=white"/>
+<img src="https://img.shields.io/badge/Email-C084FC?style=flat-square&logo=gmail&logoColor=white" alt="Email"/>
 </a>
-<a href="https://github.com/oouissal">
-<img src="https://img.shields.io/badge/GitHub-251735?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
+<img src="https://img.shields.io/badge/Morocco-Agadir-F9A8D4?style=flat-square&logo=googlemaps&logoColor=white" alt="Location"/>
 
 <br/><br/>
 
-**Data & AI Engineering Student · Full-Stack Developer**
-
-*୨୧ ── From data to intelligence, from ideas to impact. ── ୨୧*
-
-Agadir, Morocco · Open to PFE Opportunities 2027
+*୨୧ ── building intelligent things, one line of code at a time ── ୨୧*
 
 </div>
 
----
-
-## ୨୧ About Me
-
-I'm a final-year engineering student specializing in **Data & Artificial Intelligence** at École Polytechnique d'Agadir – Universiapolis.
-
-I enjoy building intelligent systems that connect data, machine learning and software engineering. From developing predictive models and designing data pipelines to building full-stack applications, I'm interested in the entire journey from raw data to real-world solutions.
+## ୨୧ A little about me
 
 ```python
 class OuissalNari:
-
     def __init__(self):
-        self.education = "Engineering Degree in Computer Science"
-        self.specialization = "Data & Artificial Intelligence"
-
-        self.interests = [
-            "Machine Learning & Deep Learning",
-            "Computer Vision",
-            "Data Engineering & Big Data",
-            "Generative AI & Intelligent Systems",
-            "Full-Stack Development"
+        self.role = "Data & AI Engineering Student (final year)"
+        self.school = "Universiapolis · Agadir, Morocco"
+        self.focus = [
+            "Machine Learning & Computer Vision",
+            "Data Engineering (PySpark, Medallion Architecture)",
+            "Full-Stack Development (Next.js, FastAPI, Laravel)",
         ]
+        self.languages = {"Arabic": "native", "French": "C2", "English": "C2"}
+        self.looking_for = "PFE 2027 · Data / AI Engineering"
 
-        self.languages = {
-            "Arabic": "Native",
-            "French": "Fluent",
-            "English": "C1"
-        }
-
-        self.current_focus = [
-            "Building intelligent applications",
-            "Exploring scalable data architectures",
-            "Developing end-to-end AI solutions"
-        ]
-
-        self.looking_for = "PFE Internship · 2027"
-
-    def introduce(self):
-        return "Curiosity drives me. Code brings ideas to life. ♡"
+    def say_hello(self):
+        return "Turning curiosity into code. ♡"
 
 
 me = OuissalNari()
 ```
 
-### A few things about me
+I'm a final-year engineering student specializing in **Data & Artificial Intelligence**. I like working across the whole chain: training a computer vision model, building the data pipeline behind it, and shipping the application that people actually use.
 
-- 🧠 **Interested in:** Machine Learning, Deep Learning, Computer Vision and Data Engineering.
-- 🚛 **Contributing to:** TruckNet, an AI-powered transport safety and ESG initiative.
-- 🏆 **Achievement:** First Prize – Best Entrepreneurial Potential, FEECRA 2026.
-- 💻 **Experience:** Software Engineering at INTIC Solutions and Data Engineering at Azura Group (MARAISSA).
-- 🔍 **Currently exploring:** Generative AI, intelligent systems and scalable architectures.
-- 💌 **Looking for:** A 5–6 month PFE internship starting January 2027 in Data, AI or Software Engineering.
+* <img src="https://api.iconify.design/lucide/truck.svg?color=%23EC4899" width="18" height="18" align="center"/> **Building:** TruckNet, an AI-powered transport safety and ESG startup I co-founded.
+* <img src="https://api.iconify.design/lucide/trophy.svg?color=%23EC4899" width="18" height="18" align="center"/> **Achievement:** First Prize at FEECRA 2026.
+* <img src="https://api.iconify.design/lucide/briefcase.svg?color=%23EC4899" width="18" height="18" align="center"/> **Recently:** summer 2026 internship at INTIC Solutions (WavePMS V2.0, Sofobin PV, AI-security partnership project).
+* <img src="https://api.iconify.design/lucide/brain.svg?color=%23EC4899" width="18" height="18" align="center"/> **Exploring:** PostgreSQL Row-Level Security and advanced Next.js patterns.
+* <img src="https://api.iconify.design/lucide/mail.svg?color=%23EC4899" width="18" height="18" align="center"/> **Open to:** AI, Data Science and Data Engineering collaborations, and a PFE for 2027.
 
 ---
 
-## ♡ Professional Experience
+## ♡ Experience
 
 <table>
 <tr>
-<td width="55" align="center">✧</td>
+<td width="65" align="center">୨୧</td>
 <td>
 
-### Software Engineering Intern
+### Software Engineer Intern
 
-**INTIC Solutions** · Agadir, Morocco
+**INTIC Solutions** · Agadir, Morocco · Jul – Sep 2026
 
-`Jul 2026 – Sep 2026`
+Worked on **WavePMS V2.0** (Laravel, Filament, Livewire): internationalization, admin resources, widgets, tests and documentation. Rebuilt part of the front-end of the **Sofobin PV** catalogue (Next.js, Payload, PostgreSQL). Evaluated an AI-powered SAST platform within a partnership project with a Prague-based security startup.
 
-Contributed to multiple software development projects, including:
-
-- **WavePMS V2.0:** Developed and enhanced administrative resources, widgets, multilingual support, automated tests and technical documentation.
-- **Sofobin PV:** Contributed to front-end development of a photovoltaic product catalogue.
-- **Application Security:** Participated in the evaluation of an AI-powered SAST platform as part of a technology partnership project.
-
-**Technologies:** Laravel · Filament · Livewire · Next.js · PostgreSQL · Docker
+<sub>Laravel · Next.js · PostgreSQL · Application Security</sub>
 
 </td>
 </tr>
-
 <tr>
-<td align="center">୨୧</td>
+<td align="center">✿</td>
 <td>
 
-### Data & Web Development Intern
+### Co-founder
 
-**Azura Group – MARAISSA** · Morocco
+**TruckNet** · AI & Transport Safety
 
-`Jul 2025 – Sep 2025`
+Co-building a platform for Moroccan transport SMEs: computer vision for blind-spot detection, IoT fleet monitoring and AI-assisted ESG reporting. Winner of First Prize at FEECRA 2026.
 
-Contributed to DATAFLOW, a secure SQL-based web application, working on data-oriented functionality and application development.
-
-**Technologies:** SQL · Vue.js · Tailwind CSS · Spring Boot · PostgreSQL · Docker
+<sub>Entrepreneurship · Product Development · Artificial Intelligence</sub>
 
 </td>
 </tr>
-
 <tr>
 <td align="center">♡</td>
 <td>
 
-### Active Member · Technical Projects
+### Data Engineer Intern
 
-**TruckNet** · Transport Technology & Artificial Intelligence
+**Azura Group (MARAISSA)** · Morocco
 
-Contributing to the development of intelligent solutions for transport SMEs, combining computer vision, IoT fleet monitoring and AI-assisted ESG reporting.
+Contributed to the **DATAFLOW** project as a data engineering intern.
 
-**Technologies:** Python · YOLOv8 · FastAPI · React · IoT · AI
-
-🏆 First Prize – Best Entrepreneurial Potential · FEECRA 2026
+<sub>Data Engineering · Data Pipelines</sub>
 
 </td>
 </tr>
@@ -140,109 +99,66 @@ Contributing to the development of intelligent solutions for transport SMEs, com
 
 ---
 
-## ✧ Selected Projects
+## ✧ Things I've been building
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-<h3>🚛 TruckNet</h3>
+<h3><img src="https://api.iconify.design/lucide/truck.svg?color=%23EC4899" width="22" height="22" align="center"/> TruckNet</h3>
 
-**AI-Powered Transport Intelligence**
+**Transport Safety & ESG Intelligence**
 
-An intelligent ecosystem designed to improve transport safety, fleet management and ESG reporting.
+An intelligent platform for Moroccan transport SMEs, made of three modules.
 
-- SafeDetect: Computer vision for blind-spot detection.
-- TruckNet Core: IoT-based fleet monitoring.
-- ESG ReportFlow: AI-assisted ESG and CSRD reporting.
+* <img src="https://api.iconify.design/lucide/scan-eye.svg?color=%23C084FC" width="16" height="16" align="center"/> **SafeDetect:** blind-spot detection with YOLOv8 and a 24 GHz radar
+* <img src="https://api.iconify.design/lucide/radio-tower.svg?color=%23C084FC" width="16" height="16" align="center"/> **TruckNet Core:** real-time IoT fleet dashboard
+* <img src="https://api.iconify.design/lucide/leaf.svg?color=%23C084FC" width="16" height="16" align="center"/> **ESG Platform:** LLM-generated CSRD compliance reports
 
-`Python` `YOLOv8` `FastAPI` `React` `IoT` `LLMs`
+`Python` `YOLOv8` `FastAPI` `React` `InfluxDB` `LLMs`
 
-🏆 FEECRA 2026 – First Prize
+<br/>
 
-</td>
-
-<td width="50%" valign="top">
-
-<h3>📊 ChurnAI</h3>
-
-**Customer Churn Prediction**
-
-An end-to-end machine learning project focused on identifying customers at risk of leaving a telecommunications service.
-
-- Data preprocessing and feature engineering.
-- Model training and evaluation.
-- Interactive prediction application.
-
-`Python` `Scikit-learn` `FastAPI` `React` `MLflow` `DVC`
-
-**ROC-AUC: 84.20%**
+<img src="https://api.iconify.design/lucide/trophy.svg?color=%23F9A8D4" width="16" height="16" align="center"/> **First Prize · FEECRA 2026**
 
 </td>
-</tr>
-
-<tr>
 <td width="50%" valign="top">
 
-<h3>⚡ FleetIQ</h3>
-
-**Real-Time Big Data Pipeline**
-
-A data engineering project combining real-time data processing and machine learning workflows.
-
-- Streaming data ingestion.
-- Distributed processing.
-- ML experiment tracking.
-
-`Kafka` `Spark` `PySpark` `MLflow` `Docker`
-
-</td>
-
-<td width="50%" valign="top">
-
-<h3>🩺 Medical Diagnostic AI</h3>
-
-**Deep Learning · Medical Image Classification**
-
-A medical imaging application using transfer learning to classify X-ray images.
-
-- DenseNet121-based classification.
-- Prediction visualization.
-- Case history management.
-
-`Python` `TensorFlow` `DenseNet121` `Streamlit` `SQLite`
-
-</td>
-</tr>
-
-<tr>
-<td width="50%" valign="top">
-
-<h3>🏄 WavePMS V2.0</h3>
-
-**Multi-Tenant Hospitality SaaS**
-
-A property management platform designed for surf camps and hospitality businesses.
-
-Contributed to multilingual support, administration resources, widgets, automated tests and documentation.
-
-`PHP` `Laravel` `Filament` `Livewire` `MariaDB` `Redis`
-
-</td>
-
-<td width="50%" valign="top">
-
-<h3>🏗️ Big Data Pipeline</h3>
+<h3><img src="https://api.iconify.design/lucide/layers.svg?color=%23EC4899" width="22" height="22" align="center"/> Big Data Pipeline</h3>
 
 **Medallion Architecture**
 
-A structured data processing pipeline based on three layers:
+A data pipeline that refines data progressively to improve quality at each stage.
 
-- Bronze: Raw data ingestion.
-- Silver: Data cleaning and validation.
-- Gold: Analytics-ready datasets.
+* <img src="https://api.iconify.design/lucide/medal.svg?color=%23CD7F32" width="16" height="16" align="center"/> Bronze · Raw ingestion
+* <img src="https://api.iconify.design/lucide/medal.svg?color=%23C0C0C0" width="16" height="16" align="center"/> Silver · Cleaned and validated
+* <img src="https://api.iconify.design/lucide/medal.svg?color=%23FFD700" width="16" height="16" align="center"/> Gold · Curated, analytics-ready
 
-`Python` `PySpark` `MinIO`
+`PySpark` `MinIO` `Python`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<h3><img src="https://api.iconify.design/lucide/stethoscope.svg?color=%23EC4899" width="22" height="22" align="center"/> Medical Diagnostic AI</h3>
+
+**Deep Learning · Image Classification**
+
+A medical image classifier built on DenseNet121, with a clinician-facing interface to visualize predictions and keep a history of cases.
+
+`Python` `DenseNet121` `Streamlit` `SQLite`
+
+</td>
+<td width="50%" valign="top">
+
+<h3><img src="https://api.iconify.design/lucide/waves.svg?color=%23EC4899" width="22" height="22" align="center"/> WavePMS V2.0</h3>
+
+**Property management SaaS · Internship project**
+
+A multi-role management platform for surf camps and hospitality, scaling from a single site to national and international use. My work: i18n, Filament admin resources, widgets, automated tests and documentation.
+
+`PHP` `Laravel` `Filament` `Livewire` `MariaDB` `Redis`
 
 </td>
 </tr>
@@ -250,47 +166,35 @@ A structured data processing pipeline based on three layers:
 
 ---
 
-## ♡ Technical Skills
+## ♡ My tech universe
 
 <div align="center">
 
-### ୨୧ Artificial Intelligence & Machine Learning
+**୨୧ AI & Machine Learning**
 
-<img src="https://skillicons.dev/icons?i=python,tensorflow,pytorch,opencv&theme=dark"/>
-
-<br/>
-
-`Scikit-learn` · `Keras` · `YOLOv8` · `CNN` · `RNN` · `LSTM` · `Transfer Learning`
+<img src="https://skillicons.dev/icons?i=python,tensorflow,opencv&theme=dark" alt="AI and Machine Learning"/>
 
 <br/><br/>
 
-### ୨୧ Data Engineering & Big Data
+**୨୧ Data Engineering & Databases**
 
-<img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite,redis&theme=dark"/>
-
-<br/>
-
-`Apache Spark` · `PySpark` · `Kafka` · `Hadoop` · `HDFS` · `ETL` · `MinIO`
+<img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite,redis&theme=dark" alt="Databases"/>
 
 <br/><br/>
 
-### ୨୧ Full-Stack Development
+**୨୧ Full-Stack Development**
 
-<img src="https://skillicons.dev/icons?i=react,nextjs,typescript,javascript,nodejs,php,laravel,tailwind&theme=dark"/>
-
-<br/>
-
-`FastAPI` · `Flask` · `Spring Boot` · `Vue.js` · `Angular` · `Filament`
+<img src="https://skillicons.dev/icons?i=nextjs,react,ts,js,nodejs,fastapi,php,laravel,tailwind&theme=dark" alt="Full Stack Development"/>
 
 <br/><br/>
 
-### ୨୧ Tools & DevOps
+**୨୧ Tools & Environment**
 
-<img src="https://skillicons.dev/icons?i=git,github,docker,linux,vscode,postman&theme=dark"/>
+<img src="https://skillicons.dev/icons?i=git,github,linux,docker,vscode&theme=dark" alt="Developer Tools"/>
 
 <br/>
 
-`Jupyter` · `Google Colab` · `Streamlit` · `MLflow` · `DVC`
+<sub>Python · Java · SQL · PySpark · Pandas · NumPy · YOLOv8 · MinIO · InfluxDB · Streamlit · Filament · Livewire · PHPUnit</sub>
 
 </div>
 
@@ -298,54 +202,40 @@ A structured data processing pipeline based on three layers:
 
 ## ✧ Certifications
 
-- **Advanced Java Programming** – IBM
-- **Big Data with Apache Spark and Hadoop** – IBM
-- **Flutter and Dart Development** – IBM
-- **Customer Churn Prediction with PySpark** – IBM
-- **AI For Everyone** – DeepLearning.AI
-- **Introduction to Machine Learning** – Orange Digital Center
+* <img src="https://api.iconify.design/lucide/award.svg?color=%23EC4899" width="18" height="18" align="center"/> **Authentication and Authorization in Node.js** · IBM
+* <img src="https://api.iconify.design/lucide/award.svg?color=%23EC4899" width="18" height="18" align="center"/> **Speed Up Data Analysis and Presentation Building** · Google
 
 ---
 
-## ୨୧ GitHub Statistics
+## ✿ GitHub corner
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=oouissal&show_icons=true&hide_border=true&bg_color=160D24&title_color=F9A8D4&icon_color=C084FC&text_color=F3E8FF&ring_color=EC4899"/>
+<img width="49%" src="https://raw.githubusercontent.com/oouissal/oouissal/main/profile-summary-card-output/dracula/3-stats.svg" alt="GitHub Stats"/>
+<img width="49%" src="https://raw.githubusercontent.com/oouissal/oouissal/main/profile-summary-card-output/dracula/2-most-commit-language.svg" alt="Top Languages"/>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=oouissal&layout=compact&hide_border=true&bg_color=160D24&title_color=F9A8D4&text_color=F3E8FF"/>
+<br/>
 
-<br/><br/>
-
-<img width="75%" src="https://github-readme-streak-stats.herokuapp.com/?user=oouissal&hide_border=true&background=160D24&ring=EC4899&fire=F9A8D4&currStreakLabel=F9A8D4&sideLabels=C084FC&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=B8A9C9"/>
+<img width="49%" src="https://raw.githubusercontent.com/oouissal/oouissal/main/profile-summary-card-output/dracula/1-repos-per-language.svg" alt="Repos per Language"/>
+<img width="49%" src="https://raw.githubusercontent.com/oouissal/oouissal/main/profile-summary-card-output/dracula/4-productive-time.svg" alt="Productive Time"/>
 
 </div>
 
 ---
 
-## ♡ Beyond the Code
-
-I believe good engineering is about more than writing code. It's about curiosity, critical thinking, collaboration and understanding the problems we're trying to solve.
+## ୨୧ Beyond the code
 
 ```javascript
 const ouissal = {
-    mindset: "Learn continuously. Build thoughtfully.",
-
-    strengths: [
-        "Problem Solving",
-        "Critical Thinking",
-        "Teamwork",
-        "Adaptability"
+    mindset: "Always curious, always learning",
+    strengths: ["Problem-solving", "Critical thinking", "Teamwork", "Adaptability"],
+    loves: [
+        "Turning data into decisions",
+        "Shipping ideas as real products",
+        "Understanding how things work end to end",
+        "Learning in public"
     ],
-
-    interests: [
-        "Artificial Intelligence",
-        "Data-Driven Innovation",
-        "Entrepreneurship",
-        "Building Meaningful Products"
-    ],
-
-    philosophy: "Think deeply. Create boldly. Keep growing. ♡"
+    philosophy: "Dream big. Think deeply. Build thoughtfully. ♡"
 };
 ```
 
@@ -353,24 +243,21 @@ const ouissal = {
 
 <div align="center">
 
-## Let's Build Something Meaningful ♡
+## Let's create something meaningful ♡
 
-I'm always interested in connecting with people working on AI, Data Engineering and innovative software solutions.
-
-**Open to PFE opportunities · 2027**
+Whether it's an AI idea, a data challenge, a collaboration or a PFE opportunity, my inbox is open.
 
 <a href="mailto:nari.ouissall@gmail.com">
-<img src="https://img.shields.io/badge/LET'S%20TALK-DB4A91?style=for-the-badge&logo=gmail&logoColor=white"/>
+<img src="https://img.shields.io/badge/LET'S%20TALK-EC4899?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
 </a>
-
 <a href="https://www.linkedin.com/in/ouissal-nari-33257b313/">
-<img src="https://img.shields.io/badge/LET'S%20CONNECT-8B5CF6?style=for-the-badge&logo=linkedin&logoColor=white"/>
+<img src="https://img.shields.io/badge/CONNECT-C084FC?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
 </a>
 
 <br/><br/>
 
-<sub>Made with ♡, curiosity, and a little bit of pink.</sub>
+<sub>Made with ♡, curiosity and a little bit of pink.</sub>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:F9A8D4,45:DB4A91,75:8B5CF6,100:160D24&height=110&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:F9A8D4,45:EC4899,75:8B5CF6,100:1A1025&height=100&section=footer" width="100%"/>
 
 </div>
